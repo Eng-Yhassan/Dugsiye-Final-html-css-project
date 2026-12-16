@@ -283,11 +283,7 @@ header .mobile-menu .btn{
 }
 
 
-.classes-grid .gridboxes{
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 20px;
-}
+
 
 .classes-grid .gridboxes .gridinfo1{
    color: #ED563B;
@@ -304,14 +300,26 @@ header .mobile-menu .btn{
     font-size: 3rem;
 }
 
+.classes-grid .gridboxes .leftgrid button{
+    background-color: #ED563B;
+    color: white;
+    width: 100%;
+    padding:12px 20px;
+    font-size: 1.2rem;
+    border: none;
+}
+.classes-grid .gridboxes .leftgrid{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 .gridinfo2 {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    margin-top: 20px;
-    gap: 20px;
-    grid-column: 2 / -1;
-    grid-row: 1 / span 4;
+    /* gap: 13px; */
+    
 }
 
 .gridinfo2 button{
@@ -329,6 +337,15 @@ header .mobile-menu .btn{
     font-size: 1rem;
     color: rgba(79, 75, 75,0.8);
 }
+
+
+
+.classes-grid .gridboxes {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
 
 /* Tablet and mobile */
 
@@ -422,13 +439,9 @@ header .mobile-menu .btn{
     }
 
     /* Classes section */
+    
     .classes-grid .gridboxes {
         grid-template-columns: 1fr;
     }
-
-    .gridinfo2 {
-        grid-column: 1 / -1;
-    
-    }
-    
+  
 }
