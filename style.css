@@ -347,6 +347,209 @@ header .mobile-menu .btn{
 }
 
 
+
+/* Classes Schedule */
+
+.Classes-Schedule .schedule-info .schedule-title {
+    text-align: center;
+}
+
+.Classes-Schedule .schedule-info .schedule-title h2{
+    text-transform: uppercase;
+    color: white;
+    margin-top: 20px;
+}
+.Classes-Schedule .schedule-info .schedule-title img{
+    width: 30px;
+    margin-block: 28px;
+}
+.Classes-Schedule .schedule-info .schedule-title span{
+    color: #ED563B;
+}
+
+.Classes-Schedule .schedule-info .schedule-title p{
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 1);
+}
+
+.Classes-Schedule .schedule-info .schedule-tableinfo .days {
+    text-align: center;
+    color: white;
+    margin-block: 29px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 19px;
+}
+
+.Classes-Schedule .schedule-info .schedule-tableinfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.Classes-Schedule {
+    background:
+        linear-gradient(rgba(29, 0, 84, 0.3), rgba(15, 0, 110, 0.3)),
+        url("https://templatemo.com/templates/templatemo_548_training_studio/assets/images/schedule-bg.jpg");
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    border: 1px solid white;
+    color: white;
+    margin-top: 20px;
+}
+
+table tr td {
+    padding: 20px ;
+    text-align: center;
+}
+
+
+
+/* Expert Trainers */
+.Expert-Trainers .Expert-info .Expert-title {
+    text-align: center;
+}
+
+.Expert-Trainers .Expert-info .Expert-title h2{
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+.Expert-Trainers .Expert-info .Expert-title img{
+    width: 30px;
+    margin-block: 28px;
+}
+.Expert-Trainers .Expert-info .Expert-title span{
+    color: #ED563B;
+}
+
+.Expert-Trainers .Expert-info .Expert-title p{
+    font-size: 1rem;
+    color: rgba(54, 52, 52,0.8);
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes .boxes{
+    width: 320px;
+    padding: 10px 40px;
+    background-color: #FAFAFA;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    margin-block: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes .boxes img{
+    width: 280px;
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes .boxes h5{
+    color: #ED563B;
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes .boxes p{
+    font-size: 1rem;
+    color: rgba(54, 52, 52,0.8);
+}
+.Expert-Trainers .Expert-info .Expert-boxes .boxes .icons{
+    display: flex;
+    gap: 10px;
+    color: rgb(1, 1, 31);
+    font-size: 0.8rem;
+    margin-block: 1rem;
+}
+
+.Expert-Trainers .Expert-info .Expert-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-block: 10px;
+
+}
+
+
+/* contact */
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: space-between; */
+    margin-block: 20px;
+}
+
+.contact-info {
+    background-color: #ED563B;
+    width: 949px;
+    padding: 30px 0px;
+     background:
+        linear-gradient(rgba(29, 0, 84, 0.3), rgba(15, 0, 110, 0.3)),
+        url("https://templatemo.com/templates/templatemo_548_training_studio/assets/images/contact-bg.jpg");
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    /* width: 100%; */
+    /* margin-top: 10px; */
+    /* margin-bottom: 30px; */
+    /* padding: 20px; */
+}
+
+
+
+.contact-info .form {
+    padding: 30px 40px;
+    background-color: #FAFAFA;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+
+}
+
+.contact-info form input{
+    border: 1px solid gray;
+    background-color: transparent;
+    padding: 10px;
+}
+
+.contact-info form #subject{
+    width: 98%;
+}
+.contact-info form #name{
+    width: 375px;
+}
+.contact-info form #email{
+    width: 375px;
+}
+.contact-info form #message{
+    width: 98%;
+    resize: none;
+}
+.contact-info form button {
+    border: none;
+    background-color: #ED563B;
+    padding: 13px 20px;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    margin-block: 20px;
+}
+
+footer span {
+    color: #ED563B;
+}
+
 /* Tablet and mobile */
 
 @media(max-width:768px) {
@@ -443,5 +646,19 @@ header .mobile-menu .btn{
     .classes-grid .gridboxes {
         grid-template-columns: 1fr;
     }
-  
+
+
+    /* map */
+    .map iframe{
+        width: 760px;
+    }
+
+    /* Contact  */
+    .contact-info form #name{
+        width: 98%;
+        margin-bottom: 14px;
+    }
+    .contact-info form #email{
+        width: 98%;
+    }
 }
