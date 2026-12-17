@@ -648,11 +648,7 @@ footer span {
     }
 
 
-    /* map */
-    .map iframe{
-        width: 760px;
-    }
-
+    
     /* Contact  */
     .contact-info form #name{
         width: 98%;
